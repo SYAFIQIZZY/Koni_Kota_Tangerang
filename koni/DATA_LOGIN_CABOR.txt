@@ -1,0 +1,101 @@
+================================================================================
+DAFTAR EMAIL DAN PASSWORD UNTUK LOGIN SETIAP CABOR
+KONI Kota Tangerang
+================================================================================
+
+Format: Email | Nama Cabor | Password
+================================================================================
+
+CABANG OLAHRAGA PERMAINAN (16 Cabor)
+================================================================================
+bola-basket@koni.go.id | Bola Basket | perbasi123
+bola-voli@koni.go.id | Bola Voli | pbvsi123
+bola-tangan@koni.go.id | Bola Tangan | abti123
+bulu-tangkis@koni.go.id | Bulu Tangkis | pbsi123
+cricket@koni.go.id | Cricket | pci123
+hoki@koni.go.id | Hoki | fhi123
+sepak-bola@koni.go.id | Sepak Bola | pssi123
+futsal@koni.go.id | Futsal | ffi123
+sepak-takraw@koni.go.id | Sepak Takraw | psti123
+softball@koni.go.id | Softball | perbasasi123
+squash@koni.go.id | Squash | si123
+tenis-meja@koni.go.id | Tenis Meja | ptmsi123
+e-sport@koni.go.id | E-Sport | esi123
+floorball@koni.go.id | Floorball | afi123
+rugby@koni.go.id | Rugby | prui123
+tenis-lapangan@koni.go.id | Tenis Lapangan | pelti123
+
+================================================================================
+CABANG OLAHRAGA TERUKUR (16 Cabor)
+================================================================================
+aerosport@koni.go.id | Aerosport | fasi123
+angkat-berat@koni.go.id | Angkat Berat | pabersi123
+angkat-besi@koni.go.id | Angkat Besi | pabsi123
+atletik@koni.go.id | Atletik | pasi123
+arung-jeram@koni.go.id | Arung Jeram | faji123
+balap-sepeda@koni.go.id | Balap Sepeda | issi123
+balap-motor@koni.go.id | Balap Motor | imi123
+binaraga@koni.go.id | Binaraga | pbfi123
+dayung@koni.go.id | Dayung | podsi123
+drumband@koni.go.id | Drumband | pdbi123
+panjat-tebing@koni.go.id | Panjat Tebing | fpti123
+akuatik@koni.go.id | Akuatik | ai123
+senam@koni.go.id | Senam | persani123
+sepatu-roda@koni.go.id | Sepatu Roda | porserosi123
+layar@koni.go.id | Layar | porlasi123
+selancar-ombak@koni.go.id | Selancar Ombak | psoi123
+
+================================================================================
+CABANG OLAHRAGA BELADIRI (16 Cabor)
+================================================================================
+anggar@koni.go.id | Anggar | ikasi123
+gulat@koni.go.id | Gulat | pgsi123
+judo@koni.go.id | Judo | pjsi123
+karate@koni.go.id | Karate | forki123
+kempo@koni.go.id | Kempo | perkemi123
+kick-boxing@koni.go.id | Kick Boxing | kbi123
+muaythai@koni.go.id | Muaythai | mi123
+pencak-silat@koni.go.id | Pencak Silat | ipsi123
+taekwondo@koni.go.id | Taekwondo | ti123
+tarung-derajat@koni.go.id | Tarung Derajat | kodrat123
+tinju@koni.go.id | Tinju | pertina123
+wushu@koni.go.id | Wushu | wi123
+mixed-martial-arts@koni.go.id | Mixed Martial Arts | mma123
+jujitsu@koni.go.id | Jujitsu | pbji123
+kurash@koni.go.id | Kurash | perkushi123
+sambo@koni.go.id | Sambo | persambi123
+
+================================================================================
+CABANG OLAHRAGA KONSENTRASI (10 Cabor)
+================================================================================
+biliar@koni.go.id | Biliar | pobsi123
+bridge@koni.go.id | Bridge | gabsi123
+catur@koni.go.id | Catur | percasi123
+gateball@koni.go.id | Gateball | pergatsi123
+menembak@koni.go.id | Menembak | perbakin123
+panahan@koni.go.id | Panahan | perpani123
+petanque@koni.go.id | Petanque | fopi123
+golf@koni.go.id | Golf | pgi123
+woodball@koni.go.id | Woodball | iwba123
+bowling@koni.go.id | Bowling | pbi123
+
+================================================================================
+BADAN FUNGSIONAL (3 Cabor)
+================================================================================
+bapopsi@koni.go.id | BAPOPSI | bapopsi123
+siwo@koni.go.id | SIWO | siwo123
+perwosi@koni.go.id | PERWOSI | perwosi123
+
+================================================================================
+CATATAN PENTING:
+================================================================================
+1. Setiap user hanya bisa mengelola data cabor mereka sendiri
+2. User cabor tidak bisa membuat atau menghapus cabor baru (hanya admin)
+3. Password default adalah: [singkatan cabor]123 (lowercase)
+4. Email format: [slug-nama-cabor]@koni.go.id
+5. Disarankan untuk mengganti password setelah login pertama kali
+
+================================================================================
+Total: 62 User Cabor telah dibuat
+================================================================================
+
